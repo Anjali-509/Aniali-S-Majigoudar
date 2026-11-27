@@ -1,9 +1,9 @@
-# Hi, I'm Anjali S Majigoudar 👋
+# Hi, I'm Anjali S Majigoudar 
 
-🎓 Third Semester AI & DS Engineering Student
+ Third Semester AI & DS Engineering Student
 🏛️ VTU | 2025 Scheme
 
-## 👩‍💻 About Me
+##  About Me
 - Currently pursuing Artificial Intelligence and Data Science.
 - Interested in programming, problem-solving and technology.
 - Learning to build real-world software applications.
@@ -11,12 +11,12 @@
   and Data Science.
 - Working towards becoming a skilled developer.
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Programming Languages
 - Java
 - C
--w Python (Learning)
+-Python (Learning)
 
 ### Development Tools
 - Git
@@ -33,14 +33,14 @@
 - Machine Learning
 - Data Analytics
 
-## 📚 Academic Learning
+##  Academic Learning
 - Object-Oriented Programming using Java
 - Data Structures and Applications
 - Operating Systems
 - Digital Design and Computer Organization
 - Probability and Statistics
 
-## 🚀 Projects
+## Projects
 
 1. Supermarket Billing System
    - Java-based billing application.
@@ -51,14 +51,14 @@
    - Arduino-based robotics project.
    - Uses ultrasonic sensors to detect obstacles.
 
-## 🎯 Future Goals
+##  Future Goals
 - Develop real-world AI and ML projects.
 - Improve problem-solving skills.
 - Learn Python and Data Analytics.
 - Build meaningful capstone projects.
 - Contribute to open-source projects.
 
-## 📫 Connect With Me
+##  Connect With Me
 - GitHub: https://github.com/Anjali-S-Majigoudar
 
 ---
