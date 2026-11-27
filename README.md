@@ -1,6 +1,6 @@
 # Hi, I'm Anjali S Majigoudar 
 
- Third Semester AI & DS Engineering Student
+ Third Semester Artificial intelligence and data science Engineering Student
 🏛️ VTU | 2025 Scheme
 
 ##  About Me
